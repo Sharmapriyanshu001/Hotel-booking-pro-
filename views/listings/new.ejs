@@ -1,0 +1,62 @@
+<!-- <% layout('/layouts/boil') -%>
+<body>
+<h3>ADD NEW POST</h3>
+<form action="/listing" method="post" enctype="multipart/form-data">
+    <label for="title">TITLE :</label>
+    <input type="text" required name="listing[title]" id="title" class="form-control" placeholder="ENTER TITLE">
+    <br>
+
+    <label for="description">DESCRIPTION :</label>
+    <textarea required name="listing[description]" id="description" class="form-control" placeholder="ENTER DESCRIPTION"></textarea>
+    <br>
+
+    <label for="image">UPLOAD IMAGE:</label>
+    <input type="file" name="listing[image]" id="image" class="form-control">
+    <br>
+
+    <label for="price">PRICE :</label>
+    <input type="number" required name="listing[price]" id="price" class="form-control" placeholder="ENTER PRICE">
+    <br>
+
+    <label for="location">LOCATION :</label>
+    <input type="text" required name="listing[location]" id="location" class="form-control" placeholder="ENTER LOCATION">
+    <br>
+
+    <label for="country">COUNTRY :</label>
+    <input type="text" required name="listing[country]" id="country" class="form-control" placeholder="ENTER COUNTRY">
+    <br><br>
+
+    <button class="btn btn-dark">SUBMIT</button>
+</form>
+</body> -->
+<% layout('/layouts/boil') -%>
+<body>
+<h3>ADD NEW POST</h3>
+<form action="/listing" method="post">
+    <label for="title">TITLE :</label>
+    <input type="text" required name="listing[title]" id="title" class="form-control" placeholder="ENTER TITLE">
+    <br>
+
+    <label for="description">DESCRIPTION :</label>
+    <textarea required name="listing[description]" id="description" class="form-control" placeholder="ENTER DESCRIPTION"></textarea>
+    <br>
+
+    <label for="image">IMAGE URL (Optional):</label>
+    <input type="text" name="listing[image]" id="image" class="form-control" placeholder="Enter image link or leave blank for default">
+    <br>
+
+    <label for="price">PRICE :</label>
+    <input type="number" required name="listing[price]" id="price" class="form-control" placeholder="ENTER PRICE">
+    <br>
+
+    <label for="location">LOCATION :</label>
+    <input type="text" required name="listing[location]" id="location" class="form-control" placeholder="ENTER LOCATION">
+    <br>
+
+    <label for="country">COUNTRY :</label>
+    <input type="text" required name="listing[country]" id="country" class="form-control" placeholder="ENTER COUNTRY">
+    <br><br>
+
+    <button class="btn btn-dark">SUBMIT</button>
+</form>
+</body>
